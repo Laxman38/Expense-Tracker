@@ -38,7 +38,9 @@ function Login() {
   const logvalidation = async (e) => {
     e.preventDefault();
     try {
-      await getusers();
+      // await getusers();
+        navigateTo("/home2", { state: { email: formdata.email } });
+
     } catch (error) {
       console.error("Login failed:", error);
     }
